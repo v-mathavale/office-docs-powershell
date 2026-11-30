@@ -1,6 +1,8 @@
 ---
 title: Values for the CustomPropertyNames parameter
-ms.date: 9/7/2023
+ms.date: 11/30/2026
+author: Srividyavaranasi 
+ms.author: srvar
 ms.audience: Admin
 ms.topic: article
 ms.service: exchange-online
@@ -9,7 +11,7 @@ ms.localizationpriority: high
 ms.collection: Strat_EX_Admin
 ms.custom:
 ms.assetid:
-description: "Learn about the valid values for the CustomPropertyNames parameter on the Get-CalendarDiagnosticsLog cmdlet in Exchange Online PowerShell."
+description: "Learn about the valid values for the CustomPropertyNames parameter on the Get-CalendarDiagnosticObjects cmdlet in Exchange Online PowerShell."
 ---
 
 # Values for the CustomPropertyNames parameter in Exchange Online PowerShell
@@ -86,8 +88,8 @@ The article describes the valid values for the _CustomPropertyNames_ parameter.
 |EventTimeBasedInboxReminders|Contains time-based Inbox reminders pertaining to calendar events.|
 |ExceptionReplaceTime|The exception replace time.|
 |ExceptionalAttendees|Boolean value indicating whether there are Exceptional Attendees.|
-|ExceptionalBody|Boolean value indicating whether there are Exceptional Body is changed.|
-|ExternalSharingMasterId|If a copy of a remote calendar in shared in the calendar, don't set the organizer, because the organizer isn't simply the owner of the current mailbox. It syncs back from master copy where it's properly evaluated when saved.|
+|ExceptionalBody|Boolean value indicating whether the Exceptional Body has changed.|
+|ExternalSharingMasterId|If a copy of a remote calendar is shared in the calendar, don't set the organizer, because the organizer isn't simply the owner of the current mailbox. It syncs back from master copy where it's properly evaluated when saved.|
 |ForwardNotificationRecipients|List of Forwarded Recipients.|
 |FreeBusyStatus|Free/busy status associated with the event.|
 |From|From email address.|
@@ -201,7 +203,7 @@ The article describes the valid values for the _CustomPropertyNames_ parameter.
 |UCInband|The XML blob of Inband data for the Lync online meeting.|
 |UCMeetingSettingSent|The XML blob of all information related to the Lync online meeting.|
 |UCMeetingSetting|The XML blob of all information related to the Lync online meeting.|
-|UCOpenedConferenceID|RThe guid associated with this online meeting.|
+|UCOpenedConferenceID|The guid associated with this online meeting.|
 |UnsendableRecipients|Recipient data for all unsendable recipients.|
 |ViewEndTime|End time of a calendar item.|
 |ViewStartTime|Start time of a calendar item.|
