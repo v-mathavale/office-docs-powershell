@@ -1,6 +1,8 @@
 ---
 title: Use C# to connect to Exchange Online PowerShell
-ms.date: 8/21/2023
+ms.date: 11/30/2026
+author: Srividyavaranasi 
+ms.author: srvar
 ms.audience: Admin
 ms.topic: article
 ms.service: exchange-online
@@ -14,7 +16,7 @@ description: "Learn about using the Exchange Online PowerShell V3 module and C# 
 
 # Use C# to connect to Exchange Online PowerShell
 
-The code samples in this article use the [Exchange Online PowerShell V3 module](exchange-online-powershell-v2.md#rest-api-connections-in-the-exo-v3-module) module to connect to Exchange Online from C#.
+The code samples in this article use the [Exchange Online PowerShell V3 module](exchange-online-powershell-v2.md#rest-api-connections-in-the-exo-v3-module) to connect to Exchange Online from C#.
 
 To install the Exchange Online PowerShell module, see [Install and update the Exchange Online PowerShell module](exchange-online-powershell-v2.md#install-and-update-the-exchange-online-powershell-module).
 
@@ -137,7 +139,7 @@ SecureString GetPassword()
 }
 ```
 
-## Sample 2: Create a multiple connections using PowerShell runspace pools
+## Sample 2: Create multiple connections using PowerShell runspace pools
 
 Use this code sample to run multiple Exchange Online PowerShell cmdlets in parallel.
 
