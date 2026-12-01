@@ -1,6 +1,8 @@
 ---
 title: "Exchange cmdlet syntax"
-ms.date: 07/11/2025
+ms.date: 12/01/2026
+ms.author: srvar
+author: Srividyavaranasi
 ms.audience: Admin
 ms.topic: article
 ms.service: exchange-online
@@ -42,7 +44,7 @@ These command conventions help you understand how a command is constructed. Exce
 
 ## Parameter sets in Exchange PowerShell
 
-Parameter sets are groups of parameters that can be used with each other in the same command. Each parameter set contains at least one parameter that isn't available in the other parameter sets, but parameter sets typically share some parameters.s.
+Parameter sets are groups of parameters that can be used with each other in the same command. Each parameter set contains at least one parameter that isn't available in the other parameter sets, but parameter sets typically share some parameters.
 
 Many cmdlets have only one parameter set, which means that all parameters can be used with each other. Other cmdlets have several parameter sets, which means some parameters can't be used with other parameters. For example, suppose the following parameter sets are available on the **New-SystemMessage** cmdlet:
 
@@ -124,10 +126,10 @@ The following list shows the valid operators you can use in an Exchange command.
 
 - `=`: The equal sign is an assignment character. The value on the right side of the equal sign is assigned to the variable on the left side. For example, `$x = Get-Mailbox`. You can also use other characters with the equal sign:
   - `+=`: Add the value on the right side of the equal sign to the current value in the variable on the left side.
-  - `-=`: Subtract the value on the right side of the equal sign from the current in the variable on the left side.
+  - `-=`: Subtract the value on the right side of the equal sign from the current value of the variable on the left side.
   - `*=`: Multiply the current value of the variable on the left side of the equal sign by the value specified on the right side.
   - `/=`: Divide the current value of the variable on the left side of the equal sign by the value specified on the right side.
-  - `%=`: Modify the current value of the variable on the left side of the equal sign by the value specified on the right side.
+  - `%=`: Divide the current value of the variable by the value on the right and assign the remainder to the variable.
 - `:`: Use a colon to separate a parameter name from the parameter value. For example, `-Enabled:$True`.
   - A colon separator works and is optional on virtually all parameter-value pairs.
   - A colon separator is required on switch parameters. For more information about switch parameters, see [about_Parameters](/powershell/module/microsoft.powershell.core/about/about_parameters).
@@ -147,7 +149,7 @@ The following list shows the valid operators you can use in an Exchange command.
 - `+`: The plus sign operator adds two values together. For example, `6 + 6` equals `12`.
 - `-`: The minus sign operator subtracts one value from another value (for example, `12 - 6` equals `6`) or indicates a negative number (for example, `-6 * 6` equals `-36`).
 - `*`: You can use an asterisk for the following tasks:
-  - **Match strings**: For example, `Get-User | Where-Object {$_.Department -like 'Sales*'})`.
+  - **Match strings**: For example, `Get-User | Where-Object {$_.Department -like 'Sales*'}`.
   - **Multiply numeric values**: For example, `6 * 6` equals `36`.
   - **Repeat the string value a specified number of times**: For example, `"Test" * 3` equals `TestTestTest`.
 - `/`: A forward slash divides one value by another. For example, `6 / 6` equals `1`.
